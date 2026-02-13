@@ -1,0 +1,17 @@
+<h1>Banking Dashboard</h1>
+<a href="/create-customer/">New Customer</a>
+<a href="/create-account/">New Account</a>
+<a href="/transactions/deposit/">Deposit</a>
+<a href="/transactions/withdraw/">Withdraw</a>
+<a href="/transactions/transfer/">Transfer</a>
+
+<table border="1">
+<tr><th>Account</th><th>Customer</th><th>Balance</th></tr>
+{% for a in accounts %}
+<tr>
+<td>{{ a.account_number }}</td>
+<td>{{ a.customer.name }}</td>
+<td>{{ a.balance }}</td>
+</tr>
+{% endfor %}
+</table>
